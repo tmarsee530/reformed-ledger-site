@@ -20,6 +20,11 @@ class Page(HTMLParser):
 pages = {}
 for path in root.rglob('*.html'):
     raw = path.read_text(encoding='utf-8')
+    expected = 'https://tmarsee530.github.io/reformed-ledger-site/' + (str(path.parent.relative_to(root)) + '/' if path.parent != root else '')
+    for pattern in [r'<link rel="canonical" href="([^"]+)"', r'<meta property="og:url" content="([^"]+)"']:
+        match = re.search(pattern, raw)
+        if not match or match.group(1) != expected:
+            errors.append(f'{path}: missing or incorrect canonical/social URL')
     parser = Page()
     parser.feed(raw)
     pages[path.resolve()] = parser
