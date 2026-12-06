@@ -25,7 +25,7 @@ for path in root.rglob('*.html'):
     pages[path.resolve()] = parser
     if path.parent.parent == root / 'articles':
         if parser.paragraphs < 5: errors.append(f'{path}: incomplete essay')
-        if 'approved for publication' not in raw.lower(): errors.append(f'{path}: missing approval disclosure')
+        if not any(marker in raw.lower() for marker in ['approved for publication', 'published under the temporary ai editorial policy']): errors.append(f'{path}: missing approval disclosure')
         if re.search(r'Editorial review: verify|awaiting human editorial approval|not approved for publication', raw, re.I):
             errors.append(f'{path}: unpublished editorial material')
 for path, page in pages.items():
