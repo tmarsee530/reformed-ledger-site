@@ -1,0 +1,31 @@
+name: Refresh RSS
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'articles/**'
+      - 'devotions/**'
+      - 'scripts/generate_feed.py'
+      - '.github/workflows/rss.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rss-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/generate_feed.py
+      - name: Save changed feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh publication RSS"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
