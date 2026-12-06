@@ -1,0 +1,27 @@
+name: Live website health
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 13 * * *'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check public pages
+        run: |
+          set -eu
+          base=https://tmarsee530.github.io/reformed-ledger-site
+          check() {
+            echo "Checking $1"
+            curl --fail --silent --show-error --location --retry 3 --retry-delay 10 --max-time 30 "$base/$1" -o /tmp/ledger-page
+            grep -Fq "$2" /tmp/ledger-page
+          }
+          check "" "The Reformed Ledger"
+          check "articles/" "Salvation by Grace Alone"
+          check "articles/salvation-by-grace-alone/" "Salvation by Grace Alone"
+          check "devotions/pilgrims-corner/" "The Burden on His Back"
+          check "sitemap.xml" "devotions/pilgrims-corner/"
+          echo "All public endpoint checks passed."
