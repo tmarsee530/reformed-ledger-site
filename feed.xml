@@ -1,8 +1,59 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>The Reformed Ledger</title><link>https://tmarsee530.github.io/reformed-ledger-site/</link><description>Examining all things in the light of Scripture.</description><language>en-us</language><atom:link href="https://tmarsee530.github.io/reformed-ledger-site/feed.xml" rel="self" type="application/rss+xml"/><item><title>The Burden on His Back</title><link>https://tmarsee530.github.io/reformed-ledger-site/devotions/pilgrims-corner/the-burden-on-his-back/</link><guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/devotions/pilgrims-corner/the-burden-on-his-back/</guid><description>A devotional on the opening of John Bunyan’s Pilgrim’s Progress.</description><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
-<item><title>Salvation by Grace Alone</title><link>https://tmarsee530.github.io/reformed-ledger-site/articles/salvation-by-grace-alone/</link><guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/salvation-by-grace-alone/</guid><description>Grace, faith and good works in Ephesians 2.</description><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
-<item><title>Why Christ Had to Become Man</title><link>https://tmarsee530.github.io/reformed-ledger-site/articles/why-christ-had-to-become-man/</link><guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/why-christ-had-to-become-man/</guid><description>The incarnation, our redemption and the comfort of a faithful high priest.</description><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
-<item><title>Understanding the Sovereignty of God</title><link>https://tmarsee530.github.io/reformed-ledger-site/articles/understanding-the-sovereignty-of-god/</link><guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/understanding-the-sovereignty-of-god/</guid><description>How God's sovereign rule gives believers confidence without diminishing human responsibility.</description><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
-<item><title>What Does It Mean to Be Reformed?</title><link>https://tmarsee530.github.io/reformed-ledger-site/articles/what-does-it-mean-to-be-reformed/</link><guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/what-does-it-mean-to-be-reformed/</guid><description>An introduction to Reformed theology, grace and the glory of God.</description><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
-<item><title>What Is the Gospel?</title><link>https://tmarsee530.github.io/reformed-ledger-site/articles/what-is-the-gospel/</link><guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/what-is-the-gospel/</guid><description>The good news of Christ’s death and resurrection, received through faith.</description><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item>
-<item><title>Why Scripture Is Our Final Authority</title><link>https://tmarsee530.github.io/reformed-ledger-site/articles/scripture-our-final-authority/</link><guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/scripture-our-final-authority/</guid><description>What happens when the Bible tells us something we would rather not hear?</description><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>The Reformed Ledger</title>
+    <link>https://tmarsee530.github.io/reformed-ledger-site/</link>
+    <description>Examining all things in the light of Scripture.</description>
+    <language>en-us</language>
+    <atom:link href="https://tmarsee530.github.io/reformed-ledger-site/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Burden on His Back</title>
+      <link>https://tmarsee530.github.io/reformed-ledger-site/devotions/pilgrims-corner/the-burden-on-his-back/</link>
+      <description>A devotional on the opening of John Bunyan’s Pilgrim’s Progress.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/devotions/pilgrims-corner/the-burden-on-his-back/</guid>
+    </item>
+    <item>
+      <title>Why Christ Had to Become Man</title>
+      <link>https://tmarsee530.github.io/reformed-ledger-site/articles/why-christ-had-to-become-man/</link>
+      <description>The incarnation, our redemption and the comfort of a faithful high priest.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/why-christ-had-to-become-man/</guid>
+    </item>
+    <item>
+      <title>What Is the Gospel?</title>
+      <link>https://tmarsee530.github.io/reformed-ledger-site/articles/what-is-the-gospel/</link>
+      <description>The good news of Christ’s death and resurrection, received through faith.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/what-is-the-gospel/</guid>
+    </item>
+    <item>
+      <title>What Does It Mean to Be Reformed?</title>
+      <link>https://tmarsee530.github.io/reformed-ledger-site/articles/what-does-it-mean-to-be-reformed/</link>
+      <description>An introduction to Reformed theology, grace and the glory of God.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/what-does-it-mean-to-be-reformed/</guid>
+    </item>
+    <item>
+      <title>Understanding the Sovereignty of God</title>
+      <link>https://tmarsee530.github.io/reformed-ledger-site/articles/understanding-the-sovereignty-of-god/</link>
+      <description>How God's sovereign rule gives believers confidence without diminishing human responsibility.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/understanding-the-sovereignty-of-god/</guid>
+    </item>
+    <item>
+      <title>Why Scripture Is Our Final Authority</title>
+      <link>https://tmarsee530.github.io/reformed-ledger-site/articles/scripture-our-final-authority/</link>
+      <description>What happens when the Bible tells us something we would rather not hear?</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/scripture-our-final-authority/</guid>
+    </item>
+    <item>
+      <title>Salvation by Grace Alone</title>
+      <link>https://tmarsee530.github.io/reformed-ledger-site/articles/salvation-by-grace-alone/</link>
+      <description>Grace, faith and good works in Ephesians 2.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://tmarsee530.github.io/reformed-ledger-site/articles/salvation-by-grace-alone/</guid>
+    </item>
+  </channel>
+</rss>
