@@ -15,6 +15,7 @@ class Page(HTMLParser):
         a = dict(attrs)
         if 'id' in a: self.ids.add(a['id'])
         if tag == 'a' and 'href' in a: self.links.append(a['href'])
+        if tag == 'img' and 'src' in a: self.links.append(a['src'])
         if tag == 'p': self.paragraphs += 1
 
 pages = {}
